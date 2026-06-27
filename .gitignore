@@ -1,0 +1,35 @@
+# Entorno y credenciales
+.venv/
+.env
+
+# Notebooks y comprobaciones locales
+# Notebooks: conservar solo la carpeta vacía
+notebooks/*
+!notebooks/.gitkeep
+
+# Comprobación local
+check_environment.py
+
+# Datos: conservar estructura, no datos
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+!data/processed/
+data/processed/*
+!data/processed/.gitkeep
+
+# Resultados: solo conservar la tabla final de la memoria
+outputs/*
+!outputs/tablas_memoria_pilares.xlsx
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Configuración local de Visual Studio Code
+.vscode/
+
+# Archivos temporales del sistema
+.DS_Store
+
